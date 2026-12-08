@@ -208,7 +208,7 @@ The interactive coaching replay combines recorded driving footage, telemetry mea
 
 ### Detailed Braking Analysis
 
-![Braking Analysis](docs/screenshots/04-braking-analysis.png)
+![Braking Analysis](docs/screenshots/03-coaching-replay.png)
 
 *Screenshot: Personal braking inputs compared with reference telemetry.*
 
@@ -218,9 +218,6 @@ Understand not only where you lose time, but also which measurable differences m
 
 ### Interactive Coaching Pauses
 
-![Coaching Pause](docs/screenshots/05-coaching-pause.png)
-
-*Screenshot: Automatic coaching pause with recommendation and telemetry information.*
 
 When a coaching recommendation appears, the replay can automatically pause.
 
